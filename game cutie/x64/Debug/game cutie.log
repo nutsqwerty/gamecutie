@@ -1,0 +1,12 @@
+﻿  main.cpp
+C:\Users\mjsda\Desktop\projcute\game cutie\main.cpp(161,41): warning C4244: 'initializing': conversion from 'T' to 'int', possible loss of data
+C:\Users\mjsda\Desktop\projcute\game cutie\main.cpp(161,41): warning C4244:         with
+C:\Users\mjsda\Desktop\projcute\game cutie\main.cpp(161,41): warning C4244:         [
+C:\Users\mjsda\Desktop\projcute\game cutie\main.cpp(161,41): warning C4244:             T=float
+C:\Users\mjsda\Desktop\projcute\game cutie\main.cpp(161,41): warning C4244:         ]
+C:\Users\mjsda\Desktop\projcute\game cutie\main.cpp(161,62): warning C4244: 'initializing': conversion from 'T' to 'int', possible loss of data
+C:\Users\mjsda\Desktop\projcute\game cutie\main.cpp(161,62): warning C4244:         with
+C:\Users\mjsda\Desktop\projcute\game cutie\main.cpp(161,62): warning C4244:         [
+C:\Users\mjsda\Desktop\projcute\game cutie\main.cpp(161,62): warning C4244:             T=float
+C:\Users\mjsda\Desktop\projcute\game cutie\main.cpp(161,62): warning C4244:         ]
+  game cutie.vcxproj -> C:\Users\mjsda\Desktop\projcute\x64\Debug\game cutie.exe
